@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "cloudcape",
+  "version": "${version}",
+  "name": "CloudCAPE",
+  "icon": "assets/cloudcape/icon.png",
+  "description": "小云朵生存服披风衣橱与客户端披风渲染。",
+  "authors": ["xWtree"],
+  "contact": { "sources": "https://github.com/CloudXmc" },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.cloudxmc.cloudcape.client.CloudCAPEClient"] },
+  "mixins": ["cloudcape.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
