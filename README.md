@@ -1,4 +1,23 @@
-# CloudCAPE
+<p align="center">
+  <img src=".github/assets/cloudxmc.png" width="112" alt="CloudXmc">
+</p>
+
+<h1 align="center">CloudCAPE</h1>
+
+<p align="center"><strong>CloudCAPE：Fabric 客户端与 Folia 服务端配套披风系统。</strong></p>
+
+<p align="center">
+  <img src=".github/assets/cloudxmc-project.svg" alt="配套项目">
+  <img src=".github/assets/cloudxmc-status.svg" alt="源码迁移">
+</p>
+
+<p align="center">
+  <a href="https://github.com/CloudXmc">组织首页</a> ·
+  <a href="docs/organization/MIGRATION.md">来源与整理记录</a> ·
+  <a href="docs/organization/CONTRIBUTING.zh-CN.md">参与贡献</a>
+</p>
+
+---
 
 CloudCAPE is split into a Fabric client mod and a Folia server plugin. The client opens the wardrobe with `Alt+Y`, downloads textures only for the local player and players reported within 64 blocks, and keeps decoded textures in memory for the current connection. Disconnecting releases those textures; no cape files are written to disk.
 
